@@ -1,8 +1,0 @@
-location / {
-	    proxy_pass http://localhost:8080;
-
-        }
-location = /signin {
-        root D:\Coding\nginx\html;
-        try_files /signin.html =404;
-    	}
